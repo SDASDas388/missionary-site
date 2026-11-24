@@ -10,7 +10,7 @@ from views.eda_kb.this_project import render as render_this_project
 from views.knowledge import render_page
 
 _CHAPTERS = [
-    ("是什么", render_what),
+    ("EDA是什么", render_what),
     ("原理图", render_schematic),
     ("仿真", render_simulation),
     ("PCB 与常见工具", render_pcb),
