@@ -6,6 +6,7 @@ from views.cpp_kb.function import render as render_function
 from views.cpp_kb.classes import render as render_classes
 from views.cpp_kb.this_project import render as render_this_project
 from views.cpp_kb.data import render as render_data_protect
+from views.cpp_kb.array_pointer_string import render as render_array_pointer_string_project
 
 from views.knowledge import render_page
 
@@ -15,6 +16,7 @@ _CHAPTERS = [
     ("函数", render_function),
     ("类", render_classes),
     ("数据的共享与保护", render_data_protect),
+    ("数组、指针与字符串", render_array_pointer_string_project),
     ("和本项目的关系", render_this_project),
 ]
 
